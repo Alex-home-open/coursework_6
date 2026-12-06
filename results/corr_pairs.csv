@@ -1,0 +1,8 @@
+﻿feature_1,group_1,feature_2,group_2,pearson_r,abs_r,spearman_r,same_group
+x,pos,cx,pos,0.9234,0.9234,0.9047,True
+y,pos,cy,pos,0.91,0.91,0.9008,True
+mean_g,rgb,mean_r,rgb,0.8749,0.8749,0.8713,True
+mean_r,rgb,hv_0,hsv,-0.8735,0.8735,-0.8929,False
+w,geo,area,geo,0.8732,0.8732,0.9282,True
+mean_r,rgb,hv_2,hsv,0.8699,0.8699,0.8596,False
+h,geo,area,geo,0.8671,0.8671,0.9136,True
