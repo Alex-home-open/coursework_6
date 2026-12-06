@@ -82,7 +82,18 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
   y_proba = model.predict_proba(X_new)
 ```
 Порядок столбцов X_new должен совпадать с payload["base_features"].
-
+```
+model.pkl содержит словарь (payload) с ключами:
+   "model"         — обученный объект StackingClassifier
+   "base_features" — список 44 имён признаков в том порядке,
+                     в котором модель обучалась
+   "classes"       — список 15 строковых метк классов
+                     (порядок соответствует индексам, которые
+                      возвращает model.predict)
+   "features"      — полный список 48 имён
+   "sklearn"       — версия sklearn на момент сохранения
+   "python"        — версия Python на момент сохранения
+```
 
 # requirements.txt
 
