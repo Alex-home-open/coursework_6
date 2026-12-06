@@ -22,13 +22,13 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 # Структура каталога COCO
 
-  coco_data/
-    annotations/
-      instances_train2017.json
-      instances_val2017.json
-    images/
-      train2017/
-      val2017/
+  coco_data/\
+    annotations/\
+      instances_train2017.json\
+      instances_val2017.json\
+    images/\
+      train2017/\
+      val2017/\
 
 # Файлы в папке results
 
