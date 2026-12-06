@@ -50,18 +50,18 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 #Таблицы и отчёты (CSV / TXT):
 
-```  feature_stats.csv          описательные статистики 44 признаков\
-  feature_rationale.csv      обоснование признаков (MI, F, RFE)\
-  corr_pearson.csv           матрица корреляций Пирсона\
-  corr_spearman.csv          матрица корреляций Спирмена\
-  corr_pairs.csv             пары признаков с |r| >= 0.85\
-  train_val.txt              размеры выборок и проверка утечки\
-  metrics.csv                метрики всех 12 моделей (CV и тест)\
-  cv_fold_scores.csv         оценки по 10 фолдам для каждой модели\
-  significance.csv           Фридман, t, Уилкоксон, знаки, Холм\
-  feature_selection.csv      отбор признаков 8 методами\
-  fs_compare.csv             качество на 44 и на 15 признаках\
-  robustness.csv             устойчивость к шуму и объёму данных\
+```  feature_stats.csv          описательные статистики 44 признаков
+  feature_rationale.csv      обоснование признаков (MI, F, RFE)
+  corr_pearson.csv           матрица корреляций Пирсона
+  corr_spearman.csv          матрица корреляций Спирмена
+  corr_pairs.csv             пары признаков с |r| >= 0.85
+  train_val.txt              размеры выборок и проверка утечки
+  metrics.csv                метрики всех 12 моделей (CV и тест)
+  cv_fold_scores.csv         оценки по 10 фолдам для каждой модели
+  significance.csv           Фридман, t, Уилкоксон, знаки, Холм
+  feature_selection.csv      отбор признаков 8 методами
+  fs_compare.csv             качество на 44 и на 15 признаках
+  robustness.csv             устойчивость к шуму и объёму данных
   classification_report.txt  точность, полнота, F1 по классам
 ```
 Модель:
