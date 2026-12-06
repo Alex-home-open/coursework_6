@@ -50,7 +50,7 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 #Таблицы и отчёты (CSV / TXT):
 
-  feature_stats.csv          описательные статистики 44 признаков\
+```  feature_stats.csv          описательные статистики 44 признаков\
   feature_rationale.csv      обоснование признаков (MI, F, RFE)\
   corr_pearson.csv           матрица корреляций Пирсона\
   corr_spearman.csv          матрица корреляций Спирмена\
@@ -63,7 +63,7 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
   fs_compare.csv             качество на 44 и на 15 признаках\
   robustness.csv             устойчивость к шуму и объёму данных\
   classification_report.txt  точность, полнота, F1 по классам
-
+```
 Модель:
 
   model.pkl                  обученная модель Stacking (~56 МБ)
