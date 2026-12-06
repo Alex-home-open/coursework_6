@@ -71,14 +71,15 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 # Использование сохранённой модели
 
-```  import joblib\
-  payload = joblib.load("results/model.pkl")\
-  model    = payload["model"]\
-  features = payload["base_features"]\
-  classes  = payload["classes"]\
+```  
+  import joblib
+  payload = joblib.load("results/model.pkl")
+  model    = payload["model"]
+  features = payload["base_features"]
+  classes  = payload["classes"]
 
-  y_pred  = model.predict(X_new)\
-  y_proba = model.predict_proba(X_new)\
+  y_pred  = model.predict(X_new)
+  y_proba = model.predict_proba(X_new)
 ```
 Порядок столбцов X_new должен совпадать с payload["base_features"].
 
