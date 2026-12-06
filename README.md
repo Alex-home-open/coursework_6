@@ -15,8 +15,8 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 Указать путь к датасету:
 
-  export COCO_DIR=/path/to/coco_data     (Linux/macOS)
-  set COCO_DIR=D:\path\to\coco_data      (Windows)
+  export COCO_DIR=/path/to/coco_data     (Linux/macOS)\
+  set COCO_DIR=D:\path\to\coco_data      (Windows)\
 
 
 
