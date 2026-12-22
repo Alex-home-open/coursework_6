@@ -34,18 +34,18 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 Рисунки (PNG):
 
-```  01_dataset_head.png        первые строки исходного DataFrame\
-  02_class_dist.png          распределение классов в train и val\
-  03_clean_report.png        этапы очистки данных\
-  04_feat_hists.png          гистограммы ключевых признаков\
-  05_train_val.png           размеры выборок train / val / test\
-  06_models_bar.png          сравнение 12 моделей по macro-F1\
-  07_confusion_matrix.png    матрица ошибок лучшей модели\
-  08_progression.png         кривая усложнения ансамблей\
-  09_improvements.png        отбор признаков и устойчивость\
-  10_corr_matrix.png         матрица корреляций 44 признаков\
-  11_corr_pairs.png          пары признаков с r >= 0.85\
-  12_significance.png        статистическая значимость моделей\
+```  01_dataset_head.png        первые строки исходного DataFrame
+  02_class_dist.png          распределение классов в train и val
+  03_clean_report.png        этапы очистки данных
+  04_feat_hists.png          гистограммы ключевых признаков
+  05_train_val.png           размеры выборок train / val / test
+  06_models_bar.png          сравнение 12 моделей по macro-F1
+  07_confusion_matrix.png    матрица ошибок лучшей модели
+  08_progression.png         кривая усложнения ансамблей
+  09_improvements.png        отбор признаков и устойчивость
+  10_corr_matrix.png         матрица корреляций 44 признаков
+  11_corr_pairs.png          пары признаков с r >= 0.85
+  12_significance.png        статистическая значимость моделей
   13_feature_rationale.png   обоснование признаков
 ```
 #Таблицы и отчёты (CSV / TXT):
