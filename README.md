@@ -13,12 +13,7 @@ pip install opencv-python scikit-learn numpy pandas matplotlib seaborn ijson sci
 
 # Запуск
 
-Указать путь к датасету:
-
-  COCO_DIR=/path/to/coco_data     (Linux/macOS)\
-  COCO_DIR=D:\path\to\coco_data      (Windows)
-
-
+!!!Для запуска программы необходимо скачать исходный датасет и изменить переменную BASE_DIR
 
 # Структура каталога COCO
 
